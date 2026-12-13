@@ -7,6 +7,14 @@
 这是基于公开资料制作的非官方三维演绎。楼位、景观、实训动作和室内陈设含创作与简化，实际情况以学院公布为准。学校名称与标识用于辨识展示对象，相关权益归原权利人所有。
 
 
+## 校园试驾
+
+[直接开车](https://2292576833.github.io/linyi-campus-tour/?v=ride10&drive=1)　·　[观察车身](https://2292576833.github.io/linyi-campus-tour/?v=ride10&drive=6&view=car&light=afternoon)　·　[进入驾驶舱](https://2292576833.github.io/linyi-campus-tour/?v=ride10&drive=1&view=cabin)　·　[夜间开灯](https://2292576833.github.io/linyi-campus-tour/?v=ride10&drive=3&light=night)
+
+在室外点「校园试驾」或按 C 上车。W 前进，S 制动后倒车，A 和 D 转向，空格刹车。V 在跟车、驾驶舱和外观间切换。鼠标按住左键拖动环视，滚轮调整距离，X 恢复当前机位。J 切换灯光，N 换一条路，R 回到本段起点，E 或 Esc 停车下车。手机可以同时按住方向键和前进或倒车键。选「换路」可切换六处起点。路线、车速与灯光为交互演示设定。
+
+车辆在 Blender 中按[2024 款小米 SU7 的车身尺寸](https://www.autohome.com.cn/6962/20452/44/Section.html?pvareaid=101504)和[小米对外观与座舱的介绍](https://www.mi.com/uk/discover/article/?id=4042)建立曲面。另参照汽车之家[前脸](https://www.autohome.com.cn/cars/imgs-6962-59881-1-11974/10433730.html)、[正侧面](https://www.autohome.com.cn/cars/imgs-6962-59881-1-11974/10433728.html)、[车尾](https://www.autohome.com.cn/cars/imgs-6962-65768-1-11974/10905658.html)及[驾驶位](https://www.autohome.com.cn/cars/imgs-6962-59881-10-4005/10116901.html)的实拍。网页中的车辆为自行建模的非官方示意，使用虚构的 LY-01 标识。车辆仅供虚拟校园内体验，并不表示学院实际配车、道路开放状况或品牌合作。
+
 ## 观察光线与造型
 
 用右上角的太阳按钮切换光照。建议将[教室晴昼](https://2292576833.github.io/linyi-campus-tour/?v=art9&place=foundation&inside=1&view=close&light=day)和[教室斜阳](https://2292576833.github.io/linyi-campus-tour/?v=art9&place=foundation&inside=1&view=close&light=afternoon)放在同一机位对照，查看高窗投影、桌面木纹与坐垫包边。
