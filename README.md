@@ -6,10 +6,22 @@
 
 这是基于公开资料制作的非官方三维演绎。楼位、景观、实训动作和室内陈设含创作与简化，实际情况以学院公布为准。学校名称与标识用于辨识展示对象，相关权益归原权利人所有。
 
+
+## 六处细节机位
+
+在校园地图下方选择照片进入细节机位，用前后箭头顺序切换。点击地图中的编号或地点列表，可返回主路线。
+
+[技能作品展](https://2292576833.github.io/linyi-campus-tour/?place=exhibit) · [镜池荷影](https://2292576833.github.io/linyi-campus-tour/?place=lotus) · [图书馆北庭](https://2292576833.github.io/linyi-campus-tour/?place=courtGarden) · [滨水步道](https://2292576833.github.io/linyi-campus-tour/?place=riverside) · [林荫车棚](https://2292576833.github.io/linyi-campus-tour/?place=bikes) · [东区篮球场](https://2292576833.github.io/linyi-campus-tour/?place=basket)
+
+在技能展点击金色互动按钮或按 E，启动展台和成对齿轮，再次操作即可停止。电脑端在画面内隐藏鼠标。按住 Alt 显示指针并暂停视角跟随。支持指针锁定的桌面浏览器可按 Q 连续环视，用 Esc 或右键释放。手机单指拖动环视，双指捏合缩放，步行时可同时拖动左侧摇杆。
+
 ## 参考资料与资源
 
 - [学院官网](https://www.lyjsxy.com/) · [学院简介](https://www.lyjsxy.com/a/4032/376/1948185596254515201.html) · [校园文化](https://www.lyjsxy.com/a/4024/505/1948185595822501890.html) · [新校区实景](https://www.lyjsxy.com/a/4033/248/2044954940740755457.html)
 - [建设工程规划](https://xzsp.linyi.gov.cn/info/1525/13564.htm) · [规划公示](https://www.thepaper.cn/newsDetail_forward_27463489) · [体育馆赛事](https://www.lyjsxy.com/a/4033/379/2092454843372867586.html)
+- [学院报到指南中的实景](https://www.lyjsxy.com/a/4033/375/2091085079425650689.html) 与 [校园影像](https://www.lyjsxy.com/a/4033/248/2044954940740755457.html) 用于核对礼堂、餐厅、图书馆和广场。
+- [河东融媒公布的总平图](https://www.thepaper.cn/newsDetail_forward_27463489)、[地块现状与区位](https://xzsp.linyi.gov.cn/info/1462/15623.htm) 与 [招生简章中的建筑效果图](https://linyi.dzwww.com/edu/news/hot/202506/t20250612_16070033.htm) 为分区、水道、东侧斜边和建筑轮廓提供参考。未采用实测地形高程。
+- [技能月活动](https://www.lyjsxy.com/a/4033/479/2128743880035262466.html)、[赛事照片](https://linyi.dzwww.com/edu/news/hot/202608/t20260826_18055786.htm) 及 [校园开放日](https://www.lyjsxy.com/a/4033/442/2115288183796670465.html) 用于构思展车、场馆、实训空间。展示中的转台和齿轮传动是为互动设计的场景。
 - Three.js 0.180.0，MIT 许可。Noto Serif SC 子集，SIL Open Font License 1.1。许可全文随网页内嵌。
 - 天空与地表使用 Poly Haven 的 [Kloofendal](https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky)、[Kloppenheim 06](https://polyhaven.com/a/kloppenheim_06_puresky)、[Aerial Grass Rock](https://polyhaven.com/a/aerial_grass_rock)，采用 [CC0](https://polyhaven.com/license)。
 
