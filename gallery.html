@@ -24,7 +24,14 @@ nav .route{font-size:13px;color:var(--soft);margin-left:auto;letter-spacing:.12e
 .frame>#enlarge{width:100%;height:100%;cursor:zoom-in;display:block;touch-action:pan-y pinch-zoom}
 .frame img{width:100%;height:100%;object-fit:cover;-webkit-user-drag:none;user-select:none}
 .zoomtag{position:absolute;right:18px;top:18px;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:#091e25a1;color:white;backdrop-filter:blur(9px);pointer-events:none}
-.frame>button:hover .zoomtag{background:#0a383a;color:#fff}
+.frame>button:hover .zoomtag,#share:hover{background:#0a383a;color:#fff}
+#share.zoomtag{right:67px;pointer-events:auto;z-index:2}
+#shareTip{position:absolute;top:18px;left:18px;color:#fff;background:#112d30e8;padding:10px 14px;border-radius:7px;font-size:13px;line-height:1.55;pointer-events:none;max-width:calc(100% - 137px)}
+#shareBox{width:min(94vw,500px);padding:24px}#shareBox .head{display:flex;align-items:center;justify-content:space-between;gap:12px}#shareBox input{width:100%;font-size:16px;border-radius:6px;background:#fff;padding:13px;margin-top:17px;border:1px solid #a8beb9}
+@media(max-width:610px){#share.zoomtag{right:54px}#shareTip{left:10px;top:10px;max-width:calc(100% - 109px);font-size:12px;padding:9px}}
+@media(max-width:365px){#share.zoomtag{right:46px}}
+td:first-child :is(a,button){color:#075c54;min-height:30px;display:inline-flex;align-items:center}
+td:first-child a{text-decoration:underline;text-underline-offset:4px;text-decoration-color:#94b5a9}
 .panel{display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;padding:clamp(24px,2.35vw,41px) clamp(23px,2.24vw,39px);gap:23px}
 .panel>div{width:100%}
 #tag,.over{color:var(--green);font-weight:600;letter-spacing:.11em;font-size:13px}
@@ -112,7 +119,7 @@ main{width:min(94%,760px)}header{min-height:78px}#brand h1{font-size:19px;letter
 <aside><a href="lighting.html">光影对照<svg><use href="#open"/></svg></a><button id="show" class="summary"><svg><use href="#list"/></svg>场景索引</button></aside></header>
 <nav aria-label="图册章节"><button data-s="0">精修<span class="wide">特写</span><b>08</b></button><button data-s="4">室外<span class="wide">校园</span><b>51</b></button><button data-s="1">室内<span class="wide">空间</span><b>40</b></button><button data-s="2">试驾<span class="wide">体验</span><b>13</b></button><button data-s="3"><span class="wide">校园</span>巡游<b>17</b></button><div class="route">新校区　 /　模型图册</div></nav>
 <article class="hero">
- <div class="frame"><button id="enlarge" aria-label="放大查看当前渲染图"><img id="photo" alt="" draggable="false"><span class="zoomtag"><svg><use href="#expand"/></svg></span></button><div id="angles" aria-label="室内机位" hidden></div><button id="notice" hidden aria-live="polite"></button></div>
+ <div class="frame"><button id="enlarge" aria-label="放大查看当前渲染图"><img id="photo" alt="" draggable="false"><span class="zoomtag"><svg><use href="#expand"/></svg></span></button><button id="share" class="zoomtag" title="复制此机位的网页版链接" aria-label="复制此机位的网页版链接"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.5 15.4 6.5M8.6 13.5 15.4 17.5"/></svg></button><span id="shareTip" hidden role="status"></span><div id="angles" aria-label="室内机位" hidden></div><button id="notice" hidden aria-live="polite"></button></div>
  <section class="panel"><div aria-live="polite"><div id="tag"></div><h2 id="title"></h2><p id="copy"></p></div>
  <div><dl class="meta"><div><dt>场景</dt><dd id="scene" class="number"></dd></div><div><dt>帧号</dt><dd id="frame" class="number"></dd></div></dl>
  <div class="actions"><a id="jump" class="cta" target="_blank" rel="noopener"><span>进入网页</span><svg><use href="#open"/></svg></a><a id="download" class="save" aria-label="保存图片"><svg><use href="#save"/></svg><span>保存图片</span></a></div></div>
@@ -123,9 +130,10 @@ main{width:min(94%,760px)}header{min-height:78px}#brand h1{font-size:19px;letter
 <section id="rail" aria-label="切换渲染图"></section>
 <footer><span><a href="lighting.html" class="lightFoot">五时段光影对照 ↗</a>画面由 Blender Cycles 渲染。校园楼位、陈设和光照为公开资料基础上的艺术化呈现。</span><span>临沂市技师学院新校区　 /　非官方三维展示</span></footer>
 </main>
+<dialog id="shareBox" aria-labelledby="shareName"><div class="head"><strong id="shareName">复制此机位的网页版链接</strong><button id="shareClose" class="circle" aria-label="关闭"><svg><use href="#close"/></svg></button></div><input readonly id="shareText" aria-label="网页版机位链接"></dialog>
 <dialog id="report" aria-labelledby="indexTitle"><div class="head"><div><div class="over">207 个机位　 /　BLENDER 5.3</div><h2 id="indexTitle">场景索引与模型记录</h2></div><button class="circle" aria-label="关闭索引" id="closeReport"><svg><use href="#close"/></svg></button></div>
 <dl class="record"></dl>
-<p>下表列出室外校园和 40 个代表性室内。点场景名称查看对应画面。在 Blender 顶部切换场景，再到图中标注的帧号，按 F12 渲染。数量按各场景直接使用的网格统计，共享原件会出现在多个场景中。</p>
+<p>点场景名查看画面。按图中帧号在 Blender 切换机位，按 F12 渲染。场景 01 复用室内外模型，场景 90 只存共享原件。各行统计直接使用的网格，同一原件可在多处出现。</p>
 <div class="bar"><input id="search" type="search" placeholder="搜索楼名、室内名称或编号" aria-label="搜索楼名、室内名称或编号"><span id="total" aria-live="polite"></span></div>
 <div class="tablebox"><table><thead><tr><th>编号与场景</th><th>网格</th><th>曲线</th><th>实例</th><th>倒角修改器</th><th>材质</th></tr></thead><tbody></tbody></table></div>
 </dialog>
@@ -173,7 +181,22 @@ async function showPhoto(v){
   note.textContent='重试原图 ↻';note.disabled=false;note.hidden=false;note.onclick=()=>showPhoto(v);
  }finally{clearTimeout(delay)}
 }
+let tipTimer;
+$('#shareClose').onclick=()=>$('#shareBox').close();
+$('#shareText').onclick=e=>e.currentTarget.select();
+$('#share').onclick=async()=>{
+ cycle(false);
+ const address='https://2292576833.github.io/linyi-campus-tour/gallery.html'+location.hash;
+ try{
+  await navigator.clipboard.writeText(address);
+  clearTimeout(tipTimer);text('#shareTip','已复制机位链接');$('#shareTip').hidden=false;
+  tipTimer=setTimeout(()=>$('#shareTip').hidden=true,2200);
+ }catch{
+  $('#shareText').value=address;$('#shareBox').showModal();$('#shareText').focus();$('#shareText').select();
+ }
+};
 function go(index,noStop=false,view=angle){
+ $('#shareTip').hidden=true;
  if(!noStop)cycle(false);
  const list=grouped[section],n=list.length;position=(index+n)%n;last[section]=position;
  const base=list[position],i=pad(position+1),count=pad(n),buttons=$('#angles');
@@ -229,7 +252,7 @@ $('#enlarge').onclick=()=>{cycle(false);viewer.showModal()};$('#closeViewer').on
 $('#show').onclick=()=>{cycle(false);report.showModal();$('#search').focus()};$('#closeReport').onclick=()=>report.close();
 document.addEventListener('visibilitychange',()=>{if(document.hidden)cycle(false)});
 document.addEventListener('keydown',e=>{
- if(report.open||e.ctrlKey||e.altKey||e.metaKey)return;
+ if(report.open||$('#shareBox').open||e.ctrlKey||e.altKey||e.metaKey)return;
  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();move(e.key==='ArrowLeft'?-1:1)}
 });
 for(let area of [$('#enlarge'),$('.pic')]){
@@ -245,11 +268,21 @@ const stats=data.stats;
 for(let [label,num] of [['全部场景',data.scenes.length],['独立网格',stats['mesh data']],['共享实例',stats.placements],['已打包图片',qa.packed]]){
  const box=document.createElement('div');box.innerHTML='<dt>'+label+'</dt><dd class="number">'+fmt(num)+'</dd>';$('.record').append(box)
 }
-for(let [i,r] of data.scenes.filter(x=>parseInt(x.name,10)===0||parseInt(x.name,10)>=2&&parseInt(x.name,10)<=41).entries()){
+for(const r of data.scenes){
+ const id=parseInt(r.name,10);
  let tr=document.createElement('tr');tr.dataset.label=r.name+' '+r.id;
- let name=document.createElement('button');name.textContent=r.name;name.onclick=()=>{report.close();if(i===0)choose(4,0);else choose(1,i-1)};
+ const light=id===91||id===92,name=document.createElement(id===90?'span':light?'a':'button');
+ name.textContent=r.name;
+ if(light){name.href='lighting.html?scene='+r.id;name.title='打开五时段光影对照';name.textContent+=' ↗'}
+ else if(id!==90)name.onclick=()=>{
+  report.close();
+  if(id===0)choose(4,0);
+  else if(id===1)choose(3,0);
+  else if(id===93||id===94)choose(2,id===93?0:7);
+  else choose(1,id-2);
+ };
  tr.insertCell().append(name);
- for(let n of [r.mesh,r.curve,r.instances,r.bevels,r.materials])tr.insertCell().textContent=fmt(n);
+ for(let n of [r.mesh,r.curve,r.instances,r.bevels,r.materials])tr.insertCell().textContent=id===1?'—':fmt(n);
  $('tbody').append(tr);
 }
 $('#search').oninput=()=>{
@@ -258,6 +291,7 @@ $('#search').oninput=()=>{
  text('#total',i?'共 '+i+' 个场景':'未找到场景');$('.tablebox').scrollTop=0;
 };
 $('#search').oninput();
+function openLink(){
 const [start,index,view]=location.hash.slice(1).split('-').map(v=>Number(v)-1);
 const params=new URLSearchParams(location.search),site=params.get('place'),inside=params.has('inside'),mode=params.get('view');
 const chapter=inside?1:4,slot=grouped[chapter].findIndex(q=>q.key===site);
@@ -266,4 +300,7 @@ else if(site&&slot!==-1){
  if(!inside&&mode==='close'&&['axis','gate'].includes(site))choose(4,site==='gate'?46:47);
  else choose(chapter,slot,inside&&mode==='close'?2:inside&&mode==='other'?1:0);
 }else choose(0,0);
+}
+window.addEventListener('hashchange',openLink);
+openLink();
 </script></body></html>
