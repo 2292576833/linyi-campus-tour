@@ -7,6 +7,14 @@
 这是基于公开资料制作的非官方三维演绎。楼位、景观、实训动作和室内陈设含创作与简化，实际情况以学院公布为准。学校名称与标识用于辨识展示对象，相关权益归原权利人所有。
 
 
+## 观察光线与造型
+
+用右上角的太阳按钮切换光照。建议将[教室晴昼](https://2292576833.github.io/linyi-campus-tour/?v=art9&place=foundation&inside=1&view=close&light=day)和[教室斜阳](https://2292576833.github.io/linyi-campus-tour/?v=art9&place=foundation&inside=1&view=close&light=afternoon)放在同一机位对照，查看高窗投影、桌面木纹与坐垫包边。
+
+[南门校名石](https://2292576833.github.io/linyi-campus-tour/?v=art9&place=gate&view=close&light=afternoon)和[广场长椅](https://2292576833.github.io/linyi-campus-tour/?v=art9&place=axis&view=close)也提供了近景。校名立体字、弯曲的扶手和椅架、轮毂及绿篱叶簇在 Blender 5.3 中制作后导回 Three.js。网页使用实时渲染，灯光方向与色温为美术设定。
+
+[查看全部楼宇](https://2292576833.github.io/linyi-campus-tour/?v=art9&buildings=1)　·　[循环参观室内](https://2292576833.github.io/linyi-campus-tour/?v=art9&rooms=1&loop=1)
+
 ## 近看室内
 
 进入房间后按 V，在“调机位”里选“近看细节”。40 个室内场景都留出了近景机位，画面停稳后仍可自由走动。选择下面的链接也可直接进入。
