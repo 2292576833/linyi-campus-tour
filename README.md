@@ -7,14 +7,24 @@
 这是基于公开资料制作的非官方三维演绎。楼位、景观、实训动作和室内陈设含创作与简化，实际情况以学院公布为准。学校名称与标识用于辨识展示对象，相关权益归原权利人所有。
 
 
+## 建筑材质与光照
+
+点右上角的太阳图标，在 06:00 至 21:00 之间拖动时间条，或轻触晨光、晴昼、斜阳、晚霞、夜景。日照与开灯时间为演示效果，适合比较同一机位在不同光线下的样貌。机位收藏也会保留所选时间。
+
+- [主楼斜阳](https://2292576833.github.io/linyi-campus-tour/?place=admin&light=afternoon) · [教学楼幕墙](https://2292576833.github.io/linyi-campus-tour/?place=maker&time=16:10) · [公寓栏杆](https://2292576833.github.io/linyi-campus-tour/?place=dorm&light=morning) · [教室窗影](https://2292576833.github.io/linyi-campus-tour/?place=foundation&inside=1&time=16:30) · [图书馆夜景](https://2292576833.github.io/linyi-campus-tour/?place=library&light=night)
+- 近看可见石材分缝、门套、檐下格栅、排水沟、台阶止滑条和窗扇。均衡及以上画质会在近处为视野中主要的玻璃立面计算校园倒影。高清与超清还会渲染部分室内地面的反射。流畅模式使用简化反射，缩短细部显示距离。
+- 光影取材于[校园影像](https://www.lyjsxy.com/a/4033/248/2044954940740755457.html)中的横向窗带、浅色外墙与门廊照片。夜间照明、材质纹理和近景构造由程序模拟。
+
 ## 从门口走进校园
 
 打开 [楼宇导览](https://2292576833.github.io/linyi-campus-tour/?buildings=1) 或按 B。选择“到门口”后，用 W、方向键或手机摇杆向前走。靠近时自动门打开，可以直接从门外看到室内。转身走出即可回到同一个入口。轻点入口标记也能朝门口走。点楼宇图片可以直接进屋，点下方楼名可以看建筑外观。
 
-- 模型包含 36 个可参观空间与 41 个入口。教学侧楼、学生公寓、东西区餐厅和南门服务亭均设有入口。图书馆有南北门，礼堂和西区餐厅也设有侧门。
-- 可在室内尝试 74 项操作。点金色标记或下方按钮，也可用数字键 1 到 3。打开“自由弹奏”后，数字键 1 到 8 对应琴键。已到访的楼宇保存在本机浏览器里。
-- [室内巡游](https://2292576833.github.io/linyi-campus-tour/?rooms=1&loop=1) 用 4 分 30 秒展示 36 个空间。[校园宣传路线](https://2292576833.github.io/linyi-campus-tour/?tour=1&loop=1) 用 100 秒展示 17 段镜头。
+- 模型有 36 处可进入的楼宇、侧楼与服务亭，设置 41 个室外入口和 4 条楼内通道，共 40 个室内场景。教学侧楼、学生公寓、东西区餐厅和南门服务亭均设有入口。图书馆有南北门，礼堂和西区餐厅也设有侧门。
+- 可在室内尝试 82 项操作。点金色标记或下方按钮，也可用数字键 1 到 3。打开“自由弹奏”后，数字键 1 到 8 对应琴键。已到访的楼宇保存在本机浏览器里。
+- [室内巡游](https://2292576833.github.io/linyi-campus-tour/?rooms=1&loop=1) 用 4 分 30 秒展示 40 个空间。[校园宣传路线](https://2292576833.github.io/linyi-campus-tour/?tour=1&loop=1) 用 100 秒展示 17 段镜头。
 - 可直接从 [基础教学楼门口](https://2292576833.github.io/linyi-campus-tour/?place=foundation&door=1)、[音乐教室](https://2292576833.github.io/linyi-campus-tour/?place=music&inside=1)、[鲁菜工坊](https://2292576833.github.io/linyi-campus-tour/?place=cook&inside=1) 或 [新能源展台](https://2292576833.github.io/linyi-campus-tour/?place=energy&inside=1) 开始。
+
+从基础课教室、家庭服务室、中餐摆台室和电商实训室的标记门还可分别走进 [厚德楼 402](https://2292576833.github.io/linyi-campus-tour/?place=de402&inside=1)、[A8 音乐厅](https://2292576833.github.io/linyi-campus-tour/?place=a8&inside=1)、[尚美工社](https://2292576833.github.io/linyi-campus-tour/?place=teahouse&inside=1) 和 [电商实训大厅](https://2292576833.github.io/linyi-campus-tour/?place=commerce&inside=1)。参考了[基础部报道](https://www.lyjsxy.com/a/4033/318/2070333203122057218.html)、[音乐会现场](https://www.lyjsxy.com/a/4033/408/2103108088713822209.html)和[校园参观图集](https://www.lyjsxy.com/a/4033/442/2115288183796670465.html)。
 
 每个入口连接一个代表性室内场景，楼号、分区、床位和场景功能为创作示意。漫游范围为模型中的校园楼宇，不含远景城市建筑，未逐层复原。实景和活动原图的权利属于原发布者。
 
