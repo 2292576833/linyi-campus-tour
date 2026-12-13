@@ -2,10 +2,21 @@
 
 [进入三维校园](https://2292576833.github.io/linyi-campus-tour/)　·　[自动循环参观](https://2292576833.github.io/linyi-campus-tour/?tour=1&loop=1)
 
-从双湖街南门出发，经校训广场、综合行政楼、图书馆与实训车间，走向东区体育馆和田径场。打开校园地图可选 12 个地点，其中 8 个地点设有室内互动。在三维画面中自动隐藏指针，滑动鼠标即可上下左右环视，按住 Alt 显示指针并固定视角，滚轮缩放。按 L 切换为按住拖动，也能在“调机位”中选择仅左右转向。选择步行后可用 W、A、S、D 移动。手机单指拖动画面可原地环视，双指捏合缩放。步行模式下能同时使用左手摇杆和右手转向。
+从双湖街南门出发，经校训广场、综合行政楼、图书馆与实训车间，走向东区体育馆和田径场。校园地图保留 12 个主要地点，楼宇导览列出全部可进入的空间。在三维画面中自动隐藏指针，滑动鼠标即可上下左右环视，按住 Alt 显示指针并固定视角，滚轮缩放。按 L 切换为按住拖动，也能在“调机位”中选择仅左右转向。选择步行后可用 W、A、S、D 移动。手机单指拖动画面可原地环视，双指捏合缩放。步行模式下能同时使用左手摇杆和右手转向。
 
 这是基于公开资料制作的非官方三维演绎。楼位、景观、实训动作和室内陈设含创作与简化，实际情况以学院公布为准。学校名称与标识用于辨识展示对象，相关权益归原权利人所有。
 
+
+## 从门口走进校园
+
+打开 [楼宇导览](https://2292576833.github.io/linyi-campus-tour/?buildings=1) 或按 B。选择“到门口”后，用 W、方向键或手机摇杆向前走。靠近时自动门打开，可以直接从门外看到室内。转身走出即可回到同一个入口。轻点入口标记也能朝门口走。点楼宇图片可以直接进屋，点下方楼名可以看建筑外观。
+
+- 模型包含 36 个可参观空间与 41 个入口。教学侧楼、学生公寓、东西区餐厅和南门服务亭均设有入口。图书馆有南北门，礼堂和西区餐厅也设有侧门。
+- 可在室内尝试 74 项操作。点金色标记或下方按钮，也可用数字键 1 到 3。打开“自由弹奏”后，数字键 1 到 8 对应琴键。已到访的楼宇保存在本机浏览器里。
+- [室内巡游](https://2292576833.github.io/linyi-campus-tour/?rooms=1&loop=1) 用 4 分 30 秒展示 36 个空间。[校园宣传路线](https://2292576833.github.io/linyi-campus-tour/?tour=1&loop=1) 用 100 秒展示 17 段镜头。
+- 可直接从 [基础教学楼门口](https://2292576833.github.io/linyi-campus-tour/?place=foundation&door=1)、[音乐教室](https://2292576833.github.io/linyi-campus-tour/?place=music&inside=1)、[鲁菜工坊](https://2292576833.github.io/linyi-campus-tour/?place=cook&inside=1) 或 [新能源展台](https://2292576833.github.io/linyi-campus-tour/?place=energy&inside=1) 开始。
+
+每个入口连接一个代表性室内场景，楼号、分区、床位和场景功能为创作示意。漫游范围为模型中的校园楼宇，不含远景城市建筑，未逐层复原。实景和活动原图的权利属于原发布者。
 
 ## 六处细节机位
 
@@ -21,6 +32,8 @@
 - [建设工程规划](https://xzsp.linyi.gov.cn/info/1525/13564.htm) · [规划公示](https://www.thepaper.cn/newsDetail_forward_27463489) · [体育馆赛事](https://www.lyjsxy.com/a/4033/379/2092454843372867586.html)
 - [学院报到指南中的实景](https://www.lyjsxy.com/a/4033/375/2091085079425650689.html) 与 [校园影像](https://www.lyjsxy.com/a/4033/248/2044954940740755457.html) 用于核对礼堂、餐厅、图书馆和广场。
 - [河东融媒公布的总平图](https://www.thepaper.cn/newsDetail_forward_27463489)、[地块现状与区位](https://xzsp.linyi.gov.cn/info/1462/15623.htm) 与 [招生简章中的建筑效果图](https://linyi.dzwww.com/edu/news/hot/202506/t20250612_16070033.htm) 为分区、水道、东侧斜边和建筑轮廓提供参考。未采用实测地形高程。
+- [基础部新址教学活动](https://www.lyjsxy.com/a/4033/318/2070333203122057218.html)、[智能制造实训工位](https://www.lyjsxy.com/a/4033/437/2113561996221227009.html)、[企业第一课](https://www.lyjsxy.com/a/4033/448/2117420837975486466.html) 提供采光、管线、隔板、地面标线和讲台参考。
+- [商务管理系校园远景](https://www.lyjsxy.com/a/4033/402/2100838648076845058.html)、[学院礼堂讲座](https://www.lyjsxy.com/a/4033/455/2120033634064277505.html) 和 [鲁网运动会图集](https://linyi.sdnews.com.cn/zwdt/202610/t20261004_4748262.htm) 提供中轴、舞台和运动场参考。
 - [技能月活动](https://www.lyjsxy.com/a/4033/479/2128743880035262466.html)、[赛事照片](https://linyi.dzwww.com/edu/news/hot/202608/t20260826_18055786.htm) 及 [校园开放日](https://www.lyjsxy.com/a/4033/442/2115288183796670465.html) 用于构思展车、场馆、实训空间。展示中的转台和齿轮传动是为互动设计的场景。
 - Three.js 0.180.0，MIT 许可。Noto Serif SC 子集，SIL Open Font License 1.1。许可全文随网页内嵌。
 - 天空与地表使用 Poly Haven 的 [Kloofendal](https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky)、[Kloppenheim 06](https://polyhaven.com/a/kloppenheim_06_puresky)、[Aerial Grass Rock](https://polyhaven.com/a/aerial_grass_rock)，采用 [CC0](https://polyhaven.com/license)。
