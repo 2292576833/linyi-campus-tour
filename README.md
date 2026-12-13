@@ -7,6 +7,16 @@
 这是基于公开资料制作的非官方三维演绎。楼位、景观、实训动作和室内陈设含创作与简化，实际情况以学院公布为准。学校名称与标识用于辨识展示对象，相关权益归原权利人所有。
 
 
+## 近看室内
+
+进入房间后按 V，在“调机位”里选“近看细节”。40 个室内场景都留出了近景机位，画面停稳后仍可自由走动。选择下面的链接也可直接进入。
+
+[教室桌椅](https://2292576833.github.io/linyi-campus-tour/?place=foundation&inside=1&view=close) · [车身与举升架](https://2292576833.github.io/linyi-campus-tour/?place=auto&inside=1&view=close) · [宿舍床铺](https://2292576833.github.io/linyi-campus-tour/?place=dorm08&inside=1&view=close) · [公寓会客区](https://2292576833.github.io/linyi-campus-tour/?place=dorm05&inside=1&view=close) · [实训工位](https://2292576833.github.io/linyi-campus-tour/?place=maker&inside=1&view=close) · [音乐教室](https://2292576833.github.io/linyi-campus-tour/?place=music&inside=1&view=close)
+
+- 鼠标滑动或手机单指拖动可以连续转头和翻转俯仰。电脑点击三维画面或按 Q 启用指针锁定，锁定后用画面中央瞄准，单击互动，按 Esc 或右键释放。浏览器可能要求先点击网页。未锁定时按住 Alt 可暂时停转并显示指针。
+- 按 X 或在“调机位”中选择“扶正画面”恢复水平。需要保持地面朝下时选择“保持直立”。按 L 切换滑动与按住拖动。视角翻转不改变建筑、家具和地面的通行边界。
+- 压弯椅背、软包坐面、床品、窗帘、器皿、车身和轮胎采用曲面模型。木饰面、棉织物、皮革、石材等按表面尺寸铺贴，并结合粗糙度、凹凸和室内灯光计算高光。室内窗景由模型渲染，在切换场景或光线时更新，使用近似视差。室内装修、窗外景观与楼层为美术示意。
+
 ## 建筑材质与光照
 
 点右上角的太阳图标，在 06:00 至 21:00 之间拖动时间条，或轻触晨光、晴昼、斜阳、晚霞、夜景。日照与开灯时间为演示效果，适合比较同一机位在不同光线下的样貌。机位收藏也会保留所选时间。
@@ -48,3 +58,19 @@
 - Three.js 0.180.0，MIT 许可。Noto Serif SC 子集，SIL Open Font License 1.1。许可全文随网页内嵌。
 - 天空与地表使用 Poly Haven 的 [Kloofendal](https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky)、[Kloppenheim 06](https://polyhaven.com/a/kloppenheim_06_puresky)、[Aerial Grass Rock](https://polyhaven.com/a/aerial_grass_rock)，采用 [CC0](https://polyhaven.com/license)。
 
+## 材质来源
+
+室内外表面的颜色、法线和粗糙度贴图由下列 [Poly Haven 的 CC0 资源](https://polyhaven.com/license)压缩打包。纹理根据模型尺度调色，用于表现材质类别。学院的实际施工选材以现场为准。
+
+- [Oak Veneer 01](https://polyhaven.com/a/oak_veneer_01) · Jenelle van Heerden
+- [American Walnut Veneer](https://polyhaven.com/a/american_walnut_veneer) · Jenelle van Heerden
+- [Cotton Jersey](https://polyhaven.com/a/cotton_jersey) · colormass、Rico Cilliers
+- [Waffle Pique Cotton](https://polyhaven.com/a/waffle_pique_cotton) · colormass、Rico Cilliers
+- [Leather White](https://polyhaven.com/a/leather_white) · Rob Tuytel
+- [Terrazzo Tiles](https://polyhaven.com/a/terrazzo_tiles) · Amal Kumar
+- [Smooth Concrete Floor](https://polyhaven.com/a/smooth_concrete_floor) · Dimitrios Savva
+- [Metal Plate](https://polyhaven.com/a/metal_plate) · Rob Tuytel
+- [Granite Tile 03](https://polyhaven.com/a/granite_tile_03) · Charlotte Baglioni
+- [Clean Asphalt](https://polyhaven.com/a/clean_asphalt) · Dimitrios Savva
+- [White Plaster 02](https://polyhaven.com/a/white_plaster_02) · Rob Tuytel
+- [Brushed Concrete](https://polyhaven.com/a/brushed_concrete) · Dario Barresi、Dimitrios Savva
