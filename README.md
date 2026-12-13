@@ -7,9 +7,17 @@
 这是基于公开资料制作的非官方三维演绎。楼位、景观、实训动作和室内陈设含创作与简化，实际情况以学院公布为准。学校名称与标识用于辨识展示对象，相关权益归原权利人所有。
 
 
+## Blender 图册与日照
+
+[场景图册](https://2292576833.github.io/linyi-campus-tour/gallery.html)　｜　[教室与南门的五时段对照](https://2292576833.github.io/linyi-campus-tour/lighting.html)
+
+点地点名称旁的介绍按钮，选择图片右下角的“查看 Blender 渲染”。图册按地点打开。在室内可切换主视角、侧视角和近景。画面旁的场景号和帧号对应 Blender 工程，支持放大、左右键和滑动切图。也可以从操作指南进入图册或光影对照。
+
+室外、室内和可驾驶轿跑的几何体、曲线、材质和实例均在 Blender 中处理过。主体结构由 Three.js 程序化生成后转入 Blender，车辆和细部使用 Blender Python 创建，局部陈设使用下文列明的开放素材。图册由 Cycles 渲染。网页以适合浏览器的网格、纹理和着色器实时显示同一校园，光照和细节精度会有差异。
+
 ## 校园试驾
 
-[直接开车](https://2292576833.github.io/linyi-campus-tour/?v=campus11&drive=1)　·　[观察车身](https://2292576833.github.io/linyi-campus-tour/?v=campus11&drive=6&view=car&light=afternoon)　·　[进入驾驶舱](https://2292576833.github.io/linyi-campus-tour/?v=campus11&drive=1&view=cabin)　·　[夜间开灯](https://2292576833.github.io/linyi-campus-tour/?v=campus11&drive=3&light=night)
+[直接开车](https://2292576833.github.io/linyi-campus-tour/?v=campus12&drive=1)　·　[观察车身](https://2292576833.github.io/linyi-campus-tour/?v=campus12&drive=6&view=car&light=afternoon)　·　[进入驾驶舱](https://2292576833.github.io/linyi-campus-tour/?v=campus12&drive=1&view=cabin)　·　[夜间开灯](https://2292576833.github.io/linyi-campus-tour/?v=campus12&drive=3&light=night)
 
 在室外点「校园试驾」或按 C 上车。W 前进，S 制动后倒车，A 和 D 转向，空格刹车。V 在跟车、驾驶舱和外观间切换。鼠标按住左键拖动环视，滚轮调整距离，X 恢复当前机位。J 切换灯光，N 换一条路，R 回到本段起点，E 或 Esc 停车下车。手机可以同时按住方向键和前进或倒车键。选「换路」可切换六处起点。路线、车速与灯光为交互演示设定。
 
@@ -17,11 +25,11 @@
 
 ## 观察光线与造型
 
-用右上角的太阳按钮切换光照。建议将[教室晴昼](https://2292576833.github.io/linyi-campus-tour/?v=campus11&place=foundation&inside=1&view=close&light=day)和[教室斜阳](https://2292576833.github.io/linyi-campus-tour/?v=campus11&place=foundation&inside=1&view=close&light=afternoon)放在同一机位对照，查看高窗投影、桌面木纹与坐垫包边。
+用右上角的太阳按钮切换光照。建议将[教室晴昼](https://2292576833.github.io/linyi-campus-tour/?v=campus12&place=foundation&inside=1&view=close&light=day)和[教室斜阳](https://2292576833.github.io/linyi-campus-tour/?v=campus12&place=foundation&inside=1&view=close&light=afternoon)放在同一机位对照，查看高窗投影、桌面木纹与坐垫包边。
 
-[南门校名石](https://2292576833.github.io/linyi-campus-tour/?v=campus11&place=gate&view=close&light=afternoon)和[广场长椅](https://2292576833.github.io/linyi-campus-tour/?v=campus11&place=axis&view=close)也提供了近景。校名立体字、弯曲的扶手和椅架、轮毂及绿篱叶簇在 Blender 5.3 中制作后导回 Three.js。网页使用实时渲染，灯光方向与色温为美术设定。
+[南门校名石](https://2292576833.github.io/linyi-campus-tour/?v=campus12&place=gate&view=close&light=afternoon)和[广场长椅](https://2292576833.github.io/linyi-campus-tour/?v=campus12&place=axis&view=close)也提供了近景。校名立体字、弯曲的扶手和椅架、轮毂及绿篱叶簇在 Blender 5.3 中制作后导回 Three.js。网页使用实时渲染，灯光方向与色温为美术设定。
 
-[查看全部楼宇](https://2292576833.github.io/linyi-campus-tour/?v=campus11&buildings=1)　·　[循环参观室内](https://2292576833.github.io/linyi-campus-tour/?v=campus11&rooms=1&loop=1)
+[查看全部楼宇](https://2292576833.github.io/linyi-campus-tour/?v=campus12&buildings=1)　·　[循环参观室内](https://2292576833.github.io/linyi-campus-tour/?v=campus12&rooms=1&loop=1)
 
 ## 近看室内
 
@@ -95,7 +103,7 @@
 
 ## Blender 优化与细节机位
 
-[桌上摊开的制图课本](https://2292576833.github.io/linyi-campus-tour/?v=campus11&view=page&light=afternoon)　·　[基础课教室书架](https://2292576833.github.io/linyi-campus-tour/?v=campus11&view=shelf)　·　[图书馆藏书](https://2292576833.github.io/linyi-campus-tour/?v=campus11&view=cabinet)　·　[南门地灯与草叶](https://2292576833.github.io/linyi-campus-tour/?v=campus11&view=grass&light=afternoon)
+[桌上摊开的制图课本](https://2292576833.github.io/linyi-campus-tour/?v=campus12&view=page&light=afternoon)　·　[基础课教室书架](https://2292576833.github.io/linyi-campus-tour/?v=campus12&view=shelf)　·　[图书馆藏书](https://2292576833.github.io/linyi-campus-tour/?v=campus12&view=cabinet)　·　[南门地灯与草叶](https://2292576833.github.io/linyi-campus-tour/?v=campus12&view=grass&light=afternoon)
 
 校园主体、道路、室内布置最初以 Three.js 生成。完整的室外与 40 个代表性室内在 Blender 中按构件处理，保留弧边、材质分区、可调整的硬边倒角、按米展开的表面与关联实例。日照演示、展台与行驶镜头使用 Cycles。网页沿用实时交互场景，使用适合浏览器的模型、贴图和着色方式。工程中的修改器、全局照明与机位景深以离线渲染为准。
 
