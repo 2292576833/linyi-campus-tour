@@ -1,0 +1,22 @@
+<!doctype html><html lang=zh-CN><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>新校区 · 三维导览</title><body style="margin:0;color:#f0fafc;background:#112e42;font:16px system-ui;display:grid;place-content:center;height:100dvh;text-align:center"><p>正在加载导览</p><a style="color:#ffdfa1" href="index.html">回到校园</a><script>
+const list=[["guide/db7455ade98325200659.bin", 428000], ["guide/983b28e321b8908466fe.bin", 428000], ["guide/383bd2a8a2eff9936cef.bin", 428000], ["guide/b3f6e9c11e29de6b5c26.bin", 428000], ["guide/9168303274ac9f7131f1.bin", 428000], ["guide/bbfa5bd2aad36bc70ef5.bin", 428000], ["guide/78afc2aa38451cd4899d.bin", 428000], ["guide/501ce2b3cc078c5419e9.bin", 428000], ["guide/65a332f2881354ec1b77.bin", 102418]],parts=[],q=document.querySelector('p');
+let n=0,c=0;
+async function worker(){
+ while(n<list.length){
+   const i=n++,[name,size]=list[i];
+   for(let k=0;k<4;k++){
+    const ctrl=new AbortController(),stop=setTimeout(()=>ctrl.abort(),22000);
+    try{
+      const x=await fetch(name+(k?'?r='+k:''),{signal:ctrl.signal});
+      const b=await x.arrayBuffer();if(!x.ok||b.byteLength!==size)throw Error();
+      parts[i]=b;q.textContent='正在加载导览　'+Math.round(++c/list.length*100)+'%';break;
+    }catch(e){if(k===3)throw e}
+    finally{clearTimeout(stop)}
+   }
+ }
+}
+Promise.all([worker(),worker(),worker(),worker()]).then(async()=>{
+ const html=await new Response(new Blob(parts).stream().pipeThrough(new DecompressionStream('gzip'))).text();
+ document.open();document.write(html);document.close()
+}).catch(()=>{q.textContent='加载中断，点此重试';q.onclick=()=>location.reload()});
+</script></body></html>

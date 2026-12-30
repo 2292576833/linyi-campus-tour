@@ -1,0 +1,22 @@
+<!doctype html><html lang=zh-CN><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>新校区 · 三维导览</title><body style="margin:0;color:#f0fafc;background:#112e42;font:16px system-ui;display:grid;place-content:center;height:100dvh;text-align:center"><p>正在加载导览</p><a style="color:#ffdfa1" href="index.html">回到校园</a><script>
+const list=[["guide/8b28ee0b9b2f545af0c7.bin", 428000], ["guide/5a07d59278ba20789d5b.bin", 428000], ["guide/ca7ad270733885b0b1ba.bin", 428000], ["guide/92633381f3ab715c1fb0.bin", 428000], ["guide/c73777a749232cd7dacb.bin", 428000], ["guide/86bbdfe325dfa6a5e6af.bin", 428000], ["guide/c5ff0a72ec0a74049910.bin", 428000], ["guide/252c2e35ef59a957d1d1.bin", 428000], ["guide/72546c45d3221d0f3b56.bin", 428000], ["guide/9704268c01b9c2bf9ece.bin", 428000], ["guide/ddff362cd955ee2e9d18.bin", 428000], ["guide/103bdbd5f05f55826043.bin", 428000], ["guide/eba6f7f5546df8f2791c.bin", 273468]],parts=[],q=document.querySelector('p');
+let n=0,c=0;
+async function worker(){
+ while(n<list.length){
+   const i=n++,[name,size]=list[i];
+   for(let k=0;k<4;k++){
+    const ctrl=new AbortController(),stop=setTimeout(()=>ctrl.abort(),22000);
+    try{
+      const x=await fetch(name+(k?'?r='+k:''),{signal:ctrl.signal});
+      const b=await x.arrayBuffer();if(!x.ok||b.byteLength!==size)throw Error();
+      parts[i]=b;q.textContent='正在加载导览　'+Math.round(++c/list.length*100)+'%';break;
+    }catch(e){if(k===3)throw e}
+    finally{clearTimeout(stop)}
+   }
+ }
+}
+Promise.all([worker(),worker(),worker(),worker()]).then(async()=>{
+ const html=await new Response(new Blob(parts).stream().pipeThrough(new DecompressionStream('gzip'))).text();
+ document.open();document.write(html);document.close()
+}).catch(()=>{q.textContent='加载中断，点此重试';q.onclick=()=>location.reload()});
+</script></body></html>
