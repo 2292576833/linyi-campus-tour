@@ -1,18 +1,20 @@
 # 临沂市技师学院 · 可步行的新校区
 
-[南门起步](https://2292576833.github.io/linyi-campus-tour/?v=walk30)　·　[走入信息工程系](https://2292576833.github.io/linyi-campus-tour/?place=computing&door=1&walkin=1)　·　[西区餐厅东侧二楼入口](https://2292576833.github.io/linyi-campus-tour/?place=canteen&door=2)　·　[高斯实景](https://2292576833.github.io/linyi-campus-tour/?scan=court)
+[南门起步](https://2292576833.github.io/linyi-campus-tour/?v=walk30)　·　[走入信息工程系](https://2292576833.github.io/linyi-campus-tour/?place=computing&door=1&walkin=1)　·　[西区餐厅东侧二楼入口](https://2292576833.github.io/linyi-campus-tour/?place=canteen&door=2)　·　[南门航拍](https://2292576833.github.io/linyi-campus-tour/?scan=flyin)　·　[体育馆内](https://2292576833.github.io/linyi-campus-tour/?scan=sportin)
 
 从南门开始，按 W 前行，鼠标拖动环视，手机用左下摇杆。也可按「走进校园」和「步行去信息工程系」跟随路线。到楼内可以沿楼梯上行，也可点「上楼」「下楼」或按 PageUp / PageDown。沿楼层走廊穿过打开的教室门，就能在座位间自由走动。「楼宇导览」中点「到门口」可快速换到其他建筑。
 
 ## 实景与空间
 
-共 29 处高斯模型。[建模出处、尺寸和待核项](https://2292576833.github.io/linyi-campus-tour/evidence.html)　·　[逐段训练记录](https://2292576833.github.io/linyi-campus-tour/evidence.html#scans)　·　[短视频时间点](https://2292576833.github.io/linyi-campus-tour/evidence.html#clips)
+共 31 处高斯模型。[建模出处、尺寸和待核项](https://2292576833.github.io/linyi-campus-tour/evidence.html)　·　[逐段训练记录](https://2292576833.github.io/linyi-campus-tour/evidence.html#scans)　·　[短视频时间点](https://2292576833.github.io/linyi-campus-tour/evidence.html#clips)
 
-其中 21 段用校方影片做多视角训练，来自学院发布的[新校区实景影像](https://www.lyjsxy.com/a/4033/248/2044954940740755457.html)。这些片段分别估计机位和训练高斯分布。其余模型来自现场照片和按资料估算的几何表面，逐项标明来源。滑杆沿原拍摄轨迹移动，也可放大、拖动，或按 A / D 移动机位。拍摄范围之外的信息有限，点「返回漫游」可回到刚才的步行位置。
+其中 21 段用校方影片做多视角训练，来自学院发布的[新校区实景影像](https://www.lyjsxy.com/a/4033/248/2044954940740755457.html)。另有两组航拍辅助训练。南门组使用四个机位，北庭组使用两个机位。片中有定帧，已按实际视角去重。南门组有 3,049 个跨机位匹配点，北庭组仅 8 个，深度很大程度上依赖建筑尺寸和地面估算。其余模型来自现场照片投影和几何表面采样。
+
+在「校园地图」选择[南门上空](https://2292576833.github.io/linyi-campus-tour/?scan=flyin)、[校训广场](https://2292576833.github.io/linyi-campus-tour/?scan=plazaair)、[图书馆北庭](https://2292576833.github.io/linyi-campus-tour/?scan=airnorth)或[西北教学区](https://2292576833.github.io/linyi-campus-tour/?scan=quad)，点「步行漫游」落到步道。接近取景位置并看向拍摄方向时，实拍训练结果自动进入画面。离开有效范围后可继续行走，几何和未拍到的室内依据资料估算。「调机位」可查看附近的实拍位置和下载已加载的模型。
 
 本页为非官方三维导览。16 栋教学、实训和餐饮建筑开设了 20 个可直接跨入的入口，另有 22 个入口连接独立室内场景。室内示意、楼层细分、机位、个别建筑对应关系和部分尺度依据公开建设记录、校方影像及现场观察估算。信息工程系两翼同属一系，教学楼按五层处理，西区餐厅主入口与外楼梯位于东侧，二楼售餐窗口位于北侧。楼间未设置已否认的玻璃连廊。请以校园现场和学校公布的资料为准。
 
-步行场景将可见物体转换为带纹理和方向的高斯表面单元，碰撞边界单独计算。独立高斯查看器按深度排序三维协方差椭球，可导出 PLY。浏览器使用 WebGL 2。首次打开按段下载程序、几何和材质，之后只会按需获取实景。高斯点数据不含原视频、声音或个人拍摄的原始文件。学校名称和标识仅用于辨识，相关权益归原权利人所有。
+步行场景将可见物体转换为带纹理和方向的高斯表面单元，碰撞边界单独计算。实拍训练的高斯椭球和步行场景共用相机，按深度排序并读取同一深度缓冲，可导出 PLY。浏览器使用 WebGL 2。首次打开按段下载程序、几何和材质，之后只会按需获取实景。高斯点数据不含原视频、声音或个人拍摄的原始文件。学校名称和标识仅用于辨识，相关权益归原权利人所有。
 
 ## 逐楼导览与室内研究
 
